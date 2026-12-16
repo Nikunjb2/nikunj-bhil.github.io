@@ -147,6 +147,28 @@ ul.plain li {
   font-style: italic;
 }
 
+/* Single post */
+.post-meta {
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: -16px;
+}
+
+ol.steps {
+  padding-left: 24px;
+  margin: 0 0 22px;
+}
+
+ol.steps li {
+  margin-bottom: 8px;
+}
+
+.loop {
+  font-weight: bold;
+  text-align: center;
+  margin: 32px 0;
+}
+
 /* Footer */
 footer {
   margin-top: 64px;
